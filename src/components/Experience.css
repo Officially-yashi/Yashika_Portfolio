@@ -1,0 +1,157 @@
+/* Experience component styles (desktop, animation and mobile) */
+
+.timeline {
+  position: relative;
+  padding-left: 62px;
+  margin-top: 40px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 14px;
+  bottom: -40px;
+  width: 2px;
+  background: linear-gradient(var(--accent), transparent);
+}
+
+.timeline__dot {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #5b5bf5;
+  box-shadow: 0 0 0 7px rgba(99, 102, 241, 0.25);
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 0 12px rgba(99, 102, 241, 0.08);
+  }
+}
+
+.timeline__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.timeline__role {
+  font-size: 2rem;
+}
+
+.timeline__summary {
+  color: var(--muted);
+  font-size: 1.3rem;
+  margin: 26px 0 30px;
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 50px;
+}
+
+.checks li {
+  display: flex;
+  gap: 14px;
+  font-size: 1.1rem;
+  opacity: 0;
+  transform: translateX(-14px);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+}
+
+.is-visible .checks li {
+  opacity: 1;
+  transform: none;
+}
+
+.checks__icon {
+  color: var(--accent-soft);
+  flex: none;
+  margin-top: 2px;
+}
+
+.timeline__role {
+  font-size: 1.5rem;
+}
+
+.timeline__summary {
+  font-size: 1.05rem;
+  margin: 18px 0 22px;
+}
+
+.checks {
+  gap: 16px 40px;
+}
+
+.checks li {
+  font-size: .95rem;
+}
+
+.timeline__card::after {
+  display: none;
+}
+
+.timeline::before {
+  transform-origin: top;
+  animation: growLine 1.4s var(--ease) both;
+}
+
+@keyframes growLine {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@media (max-width: 860px) {
+  .checks {
+    grid-template-columns: 1fr;
+  }
+  .timeline {
+    padding-left: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .checks li {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .timeline {
+    padding-left: 30px;
+    margin-top: 24px;
+  }
+  .timeline::before {
+    left: 7px;
+  }
+  .timeline__dot {
+    width: 16px;
+    height: 16px;
+    box-shadow: 0 0 0 5px rgba(99, 102, 241, .25);
+  }
+  .timeline__top {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .timeline__role {
+    font-size: 1.3rem;
+  }
+  .timeline__summary {
+    font-size: 1rem;
+  }
+  .checks {
+    gap: 14px;
+  }
+  .checks li {
+    font-size: .92rem;
+  }
+}

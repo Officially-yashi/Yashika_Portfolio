@@ -1,0 +1,57 @@
+/* Education component styles (desktop, animation and mobile) */
+
+.edu__icon {
+  color: var(--accent-soft);
+  margin-bottom: 20px;
+}
+
+.edu__title {
+  font-size: 1.7rem;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.mono-accent {
+  font-family: "JetBrains Mono", monospace;
+  color: #c4b5fd;
+  margin-top: 18px;
+  font-size: 1.1rem;
+}
+
+.cert + .cert {
+  margin-top: 26px;
+}
+
+.cert h4 {
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+
+.edu__title {
+  font-size: 1.3rem;
+}
+
+.cert h4 {
+  font-size: 1.05rem;
+}
+
+.cert + .cert {
+  margin-top: 18px;
+}
+
+.edu__icon {
+  margin-bottom: 14px;
+}
+
+.edu__icon {
+  animation: bobIcon 4.5s ease-in-out infinite;
+}
+
+@media (max-width: 640px) {
+  .edu__title {
+    font-size: 1.15rem;
+  }
+  .cert h4 {
+    font-size: 1rem;
+  }
+}

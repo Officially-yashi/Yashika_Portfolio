@@ -1,0 +1,179 @@
+/* Contact component styles (desktop, animation and mobile) */
+
+.btn--block {
+  width: 100%;
+  padding: 15px;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contact__side {
+  display: grid;
+  gap: 24px;
+}
+
+.contact__item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 28px;
+}
+
+.contact__icon {
+  color: var(--accent-soft);
+}
+
+.contact__item small {
+  display: block;
+  color: var(--muted);
+}
+
+.contact__item strong {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.form-card {
+  padding: 48px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.field {
+  display: block;
+  margin-bottom: 26px;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.field input, .field textarea {
+  width: 100%;
+  background: #202028;
+  border: 1px solid transparent;
+  border-radius: 22px;
+  padding: 22px;
+  color: var(--text);
+  font: inherit;
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  resize: vertical;
+}
+
+.field input:focus, .field textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.18);
+}
+
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] {
+  border-color: #f87171;
+}
+
+.field em {
+  display: block;
+  margin-top: 8px;
+  color: #f87171;
+  font-style: normal;
+  font-size: 0.92rem;
+}
+
+.form-note {
+  color: var(--muted);
+  margin-top: 22px;
+}
+
+.contact {
+  gap: 28px;
+}
+
+.contact__side {
+  gap: 16px;
+}
+
+.contact__item {
+  padding: 18px 22px;
+}
+
+.contact__item strong {
+  font-size: 1.15rem;
+}
+
+.form-card {
+  padding: 30px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field span {
+  font-size: .95rem;
+  margin-bottom: 8px;
+}
+
+.field input, .field textarea {
+  padding: 10px 18px;
+  border-radius: 16px;
+  font-size: .95rem;
+}
+
+.contact__side {
+  perspective: 1400px;
+}
+
+.form-card::after {
+  display: none;
+}
+
+.contact__icon {
+  animation: bobIcon 4.5s ease-in-out infinite;
+}
+
+.contact > * {
+  min-width: 0;
+}
+
+@media (max-width: 860px) {
+  .contact, .form-row {
+    grid-template-columns: 1fr;
+  }
+  .form-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact__item {
+    padding: 16px 18px;
+    gap: 14px;
+  }
+  .contact__item strong {
+    font-size: 1rem;
+    word-break: break-all;
+  }
+  .form-card {
+    padding: 20px;
+  }
+  .form-row {
+    gap: 0;
+  }
+  .field input, .field textarea {
+    padding: 14px 16px;
+    font-size: 1rem;
+  }
+  .form-note {
+    font-size: .88rem;
+  }
+}

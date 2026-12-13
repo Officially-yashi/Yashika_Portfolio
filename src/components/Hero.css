@@ -1,0 +1,390 @@
+/* Hero component styles (desktop, animation and mobile) */
+
+.eyebrow {
+  font-family: "JetBrains Mono", monospace;
+  color: var(--accent-soft);
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero__title {
+  font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  padding-top: 20px;
+}
+
+.hero__sub {
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 34em;
+  margin: 0 0 34px;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero__in {
+  opacity: 0;
+  transform: translateY(26px);
+  animation: rise 0.9s var(--ease) forwards;
+}
+
+@keyframes rise {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.orb--1 {
+  width: 520px;
+  height: 520px;
+  right: -120px;
+  top: 12%;
+  background: rgba(139, 92, 246, 0.28);
+  animation: float 11s ease-in-out infinite;
+}
+
+.orb--2 {
+  width: 380px;
+  height: 380px;
+  left: -100px;
+  bottom: 5%;
+  background: rgba(59, 130, 246, 0.18);
+  animation: float 14s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+  50% {
+    transform: translate(-30px, 40px) scale(1.08);
+  }
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.hero__roles {
+  font-family: "JetBrains Mono", monospace;
+  color: #8b7cf8;
+  font-size: 1rem;
+  margin: 22px 0 24px;
+}
+
+.hero__actions {
+  gap: 14px;
+}
+
+.hero__actions .btn {
+  padding: 14px 26px;
+  font-size: 1rem;
+}
+
+.hero__social {
+  margin-top: 28px;
+}
+
+.social-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #12121a;
+  transition: border-color .25s, transform .25s, color .25s;
+}
+
+.social-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent-soft);
+  transform: translateY(-3px);
+}
+
+.codecard {
+  position: relative;
+  background: #101018;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 0 30px 80px -30px rgba(139,92,246,.45);
+  animation: rise .9s var(--ease) forwards, bob 7s ease-in-out 1.2s infinite;
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.codecard__bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  font-family: "JetBrains Mono", monospace;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.codecard__bar span {
+  margin-left: 8px;
+}
+
+.dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+}
+
+.dot--r {
+  background: #ef5350;
+}
+
+.dot--y {
+  background: #e5b53a;
+}
+
+.dot--g {
+  background: #22c55e;
+}
+
+.codecard__body {
+  padding: 22px 24px 28px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: .98rem;
+  line-height: 2;
+  overflow-x: auto;
+}
+
+.codecard__body code {
+  font-family: inherit;
+}
+
+.ln {
+  display: inline-block;
+  width: 2.2em;
+  color: #4b4b5c;
+  user-select: none;
+}
+
+.tok-kw {
+  color: #a78bfa;
+}
+
+.tok-str {
+  color: #7cc4ff;
+}
+
+.tok-num {
+  color: #f0b36b;
+}
+
+.tok-cm {
+  color: #6b6b7d;
+}
+
+.caret {
+  display: inline-block;
+  width: 8px;
+  height: 1.1em;
+  margin-left: 4px;
+  background: var(--accent-soft);
+  vertical-align: text-bottom;
+  animation: blink 1s steps(2) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.codecard__badge {
+  position: absolute;
+  left: -36px;
+  bottom: -22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #12121a;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: .9rem;
+}
+
+.live {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 0 rgba(34,197,94,.6);
+  animation: ping 2s infinite;
+}
+
+@keyframes ping {
+  70% {
+    box-shadow: 0 0 0 9px rgba(34,197,94,0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34,197,94,0);
+  }
+}
+
+.hero__grid {
+  perspective: 1400px;
+}
+
+.codecard {
+  position: relative;
+  transform-style: preserve-3d;
+  transition:
+    opacity 0.8s var(--ease),
+    transform 0.8s var(--ease),
+    border-color 0.3s,
+    box-shadow 0.3s,
+    rotate 0.35s ease-out;
+}
+
+.codecard {
+  transition: rotate 0.35s ease-out, box-shadow 0.3s;
+}
+
+.codecard.is-tilting {
+  transition-duration: 0.08s, 0.3s !important;
+}
+
+.orb {
+  transition: translate 0.6s ease-out;
+}
+
+.codecard {
+  box-shadow: 0 30px 80px -30px rgba(139, 92, 246, 0.55), 0 0 0 1px rgba(139, 92, 246, 0.12);
+}
+
+.codecard__badge {
+  animation: bobIcon 5s ease-in-out infinite;
+}
+
+.hero__grid > * {
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__in {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+  .codecard__badge {
+    left: 12px;
+  }
+  .hero {
+    min-height: auto;
+    padding: 120px 0 70px;
+  }
+  .hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 44px;
+  }
+  .codecard {
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 96px 0 56px;
+  }
+  .hero__title {
+    font-size: 1.85rem;
+    line-height: 1.22;
+  }
+  .hero__roles {
+    font-size: .85rem;
+    margin: 16px 0 16px;
+    line-height: 1.7;
+  }
+  .hero__sub {
+    font-size: 1rem;
+    margin-bottom: 26px;
+  }
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .hero__actions .btn {
+    width: 100%;
+    padding: 15px 20px;
+  }
+  .hero__social {
+    margin-top: 22px;
+  }
+  .orb--1 {
+    width: 300px;
+    height: 300px;
+    right: -120px;
+  }
+  .orb--2 {
+    width: 240px;
+    height: 240px;
+    left: -100px;
+  }
+  .codecard {
+    border-radius: 18px;
+  }
+  .codecard__bar {
+    padding: 12px 16px;
+  }
+  .codecard__body {
+    padding: 16px 14px 22px;
+    font-size: .78rem;
+    line-height: 1.9;
+  }
+  .ln {
+    width: 1.8em;
+  }
+  .codecard__badge {
+    left: 14px;
+    bottom: -18px;
+    padding: 9px 16px;
+    font-size: .8rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero__title {
+    font-size: 1.65rem;
+  }
+}

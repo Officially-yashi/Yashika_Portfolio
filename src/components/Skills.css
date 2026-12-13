@@ -1,0 +1,64 @@
+/* Skills component styles (desktop, animation and mobile) */
+
+.skill__head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.skill__head h3 {
+  font-size: 1.4rem;
+}
+
+.icon-badge {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  color: #fff;
+  flex: none;
+}
+
+.skill__head {
+  margin-bottom: 18px;
+  gap: 12px;
+}
+
+.skill__head h3 {
+  font-size: 1.15rem;
+}
+
+.icon-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+}
+
+.icon-badge {
+  animation: bobIcon 4.5s ease-in-out infinite;
+}
+
+.skill:nth-child(2n) .icon-badge {
+  animation-delay: -1.2s;
+}
+
+.skill:nth-child(3n) .icon-badge {
+  animation-delay: -2.4s;
+}
+
+.icon-badge {
+  box-shadow: 0 10px 24px -8px rgba(139, 92, 246, 0.7);
+}
+
+@media (max-width: 640px) {
+  .skill__head h3 {
+    font-size: 1.05rem;
+  }
+  .icon-badge {
+    width: 42px;
+    height: 42px;
+  }
+}

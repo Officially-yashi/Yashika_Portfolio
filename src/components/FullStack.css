@@ -1,0 +1,74 @@
+/* FullStack component styles (desktop, animation and mobile) */
+
+.section--glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 85% 10%, rgba(139, 92, 246, 0.2), transparent 55%);
+  pointer-events: none;
+}
+
+.fs {
+  padding: 32px 30px;
+}
+
+.fs__num {
+  font-family: "JetBrains Mono", monospace;
+  color: var(--accent-soft);
+}
+
+.fs h3 {
+  font-size: 1.5rem;
+  margin: 18px 0 12px;
+}
+
+.fs p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
+
+.tag {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.85rem;
+  color: #7cb7ff;
+  background: rgba(59, 130, 246, 0.14);
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+
+.fs {
+  padding: 20px 22px;
+}
+
+.fs h3 {
+  font-size: 1.15rem;
+  margin: 10px 0 8px;
+}
+
+.fs p {
+  font-size: .92rem;
+  margin-bottom: 16px;
+}
+
+.tag {
+  font-size: .75rem;
+  padding: 4px 10px;
+}
+
+@media (max-width: 640px) {
+  .fs {
+    padding: 16px;
+  }
+  .fs h3 {
+    font-size: 1rem;
+  }
+  .fs p {
+    font-size: .85rem;
+    margin-bottom: 12px;
+  }
+  .tag {
+    font-size: .68rem;
+  }
+}

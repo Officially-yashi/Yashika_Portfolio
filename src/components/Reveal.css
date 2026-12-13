@@ -1,0 +1,35 @@
+/* Reveal component styles (desktop, animation and mobile) */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease), border-color 0.3s, box-shadow 0.3s;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal.card--hover.is-visible:hover {
+  transform: translateY(-4px);
+}
+
+.reveal {
+  transform: perspective(900px) rotateX(14deg) translateY(36px);
+  transform-origin: 50% 100%;
+}
+
+.reveal.is-visible {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal {
+    transform: none;
+  }
+}

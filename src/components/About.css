@@ -1,0 +1,113 @@
+/* About component styles (desktop, animation and mobile) */
+
+.about {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 70px;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.about__text p {
+  color: #d4d4de;
+  font-size: 1.2rem;
+  margin-bottom: 26px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.stat {
+  padding: 30px;
+}
+
+.stat__icon {
+  color: var(--accent-soft);
+  margin-bottom: 14px;
+}
+
+.stat__value {
+  font-family: "Outfit", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat__label {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.stat {
+  padding: 22px;
+}
+
+.stat__value {
+  font-size: 1.7rem;
+}
+
+.stat__label {
+  font-size: .92rem;
+}
+
+.about__text p {
+  font-size: 1.02rem;
+  margin-bottom: 18px;
+}
+
+.stats {
+  perspective: 1400px;
+}
+
+.stat__icon {
+  animation: bobIcon 4.5s ease-in-out infinite;
+}
+
+.stat:nth-child(2n) .stat__icon {
+  animation-delay: -1.5s;
+}
+
+.about > *, .stats > * {
+  min-width: 0;
+}
+
+@media (max-width: 860px) {
+  .about {
+    grid-template-columns: 1fr;
+  }
+  .about {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 560px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .stat {
+    padding: 20px;
+  }
+  .about {
+    gap: 28px;
+    margin-top: 10px;
+  }
+  .about__text p {
+    font-size: .98rem;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .stat__value {
+    font-size: 1.25rem;
+  }
+  .stat__label {
+    font-size: .8rem;
+  }
+}
