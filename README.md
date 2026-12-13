@@ -1,40 +1,88 @@
-# Yashika Parashar - Portfolio (React + Vite)
+# 👩‍💻 Yashika Parashar – Developer Portfolio
 
-## Run it
+Welcome to my personal developer portfolio! This repository contains the source code for my portfolio website, showcasing my skills, professional experience, projects, and journey as a Software Developer.
+
+## 🌐 Live Portfolio
+
+[Visit My Portfolio](https://yashika-portfolio-six.vercel.app/)
+
+## 👩‍💻 About Me
+
+Hi, I'm **Yashika Parashar**, a Software Developer with 1.3+ years of experience in web development.
+
+I specialize in building responsive, user-friendly web applications using React.js and modern frontend technologies. I also have foundational knowledge of backend development and databases, along with exposure to the MERN stack.
+
+I'm passionate about learning new technologies, solving problems, and creating impactful digital experiences.
+
+## 🛠️ Technical Skills
+
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js
+- **Styling:** Tailwind CSS, Bootstrap, Custom CSS
+- **Backend:** Node.js, Express.js (Basic)
+- **Database:** MongoDB, MySQL (Basic)
+- **API Integration:** REST APIs
+- **Tools:** VS Code, Git, GitHub, GitLab, Postman, ClickUp
+- **AI Tools:** ChatGPT, Gemini, DeepSeek, Claude Code
+
+## 💼 Professional Experience
+
+**Software Developer**
+
+- Developed responsive and reusable UI components using React.js.
+- Integrated REST APIs and implemented dynamic frontend functionality.
+- Worked on role-based access control (RBAC) and dashboard interfaces.
+- Contributed to enterprise applications and workflow management systems.
+- Collaborated with team members using GitLab and ClickUp.
+
+## 🚀 Projects
+
+This portfolio showcases my development skills, selected projects, and professional journey.
+
+More projects and updates will be added as I continue learning and building.
+
+## ⚙️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- Vite
+
+## 💻 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Officially-yashi/Yashika_Portfolio.git
 ```
+
+Navigate to the project directory:
+
+```bash
+cd Yashika_Portfolio
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
-Open the link it prints (usually http://localhost:5173).
-`npm run build` makes the final website in the `dist` folder.
 
-## Where things are
-```
-src/
-  data.js            <- ALL your text lives here (name, skills, projects, LinkedIn link...)
-  App.jsx            <- puts the sections in order
-  main.jsx           <- starts the app
-  index.css          <- shared styles (colors, buttons, cards, grids)
-  utils.js           <- shared helpers: scrollToSection, tiltCard, resetCard
-  components/
-    Navbar.jsx  + Navbar.css       top bar + mobile menu
-    Hero.jsx    + Hero.css         intro, buttons, code card (+ glow-circle drift, code-card tilt)
-    About.jsx   + About.css
-    Skills.jsx  + Skills.css
-    Experience.jsx + Experience.css
-    Work.jsx    + Work.css         project cards, "Key Contributions" toggle
-    FullStack.jsx + FullStack.css
-    Education.jsx + Education.css
-    Contact.jsx + Contact.css      form -> opens your email app
-    Footer.jsx  + Footer.css
-    Reveal.jsx  + Reveal.css       fade-in when scrolling + 3D tilt of the cards
-    ScrollProgress.jsx + .css      thin bar at the top
-    Icons.jsx                      all the small icons
-public/Yashika-Resume.pdf          <- the file the Download Resume button gives
-```
+## 📬 Connect With Me
 
-## Common edits
-- Change text, skills, projects, LinkedIn link -> `src/data.js`
-- Change the resume -> replace `public/Yashika-Resume.pdf` (keep the same name)
-- Make text smaller/bigger everywhere -> `font-size` on `html` in `src/index.css`
-- Make the 3D tilt stronger/softer -> the number in `tiltCard(..., 8)` in `src/components/Reveal.jsx` (cards) and `Hero.jsx` (code card)
+- **GitHub:** [Officially-yashi](https://github.com/Officially-yashi)
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/yuhiiyashi6/)
+- **Portfolio:** [Visit Website](https://yashika-portfolio-six.vercel.app/)
+
+---
+
+⭐ If you like my portfolio, feel free to explore the repository!
+
+**Designed & Developed by Yashika Parashar ❤️**
