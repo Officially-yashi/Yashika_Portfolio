@@ -19,7 +19,7 @@ I'm passionate about learning new technologies, solving problems, and creating i
 - **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js
 - **Styling:** Tailwind CSS, Bootstrap, Custom CSS
 - **Backend:** Node.js, Express.js (Basic)
-- **Database:** MongoDB, MySQL (Basic)
+- **Database:** MongoDB
 - **API Integration:** REST APIs
 - **Tools:** VS Code, Git, GitHub, GitLab, Postman, ClickUp
 - **AI Tools:** ChatGPT, Gemini, DeepSeek, Claude Code
