@@ -123,9 +123,11 @@ export const FULLSTACK = [
 ];
 
 export const EDUCATION = {
-  degree: "Bachelor of Technology – Computer Science & Engineering",
-  school: "RGPV University",
+  degree: "B.Tech – Computer Science & Engineering",
+  clg: "Sri Aurobindo Institute Of Technology, Indore (M.P)",
+  school:"ST. Sebastian's Higher Secondary School, Indore (M.P)",
   years: "2021 - 2025",
+  cgpa: "CGPA: 6.68",
   certs: [
     { title: "Full Stack Web Development", org: "Coding Thinker" },
     { title: "Information Technology Excellence Programme (ITEP 2024–25)", org: "InfoBeans Foundation" },
