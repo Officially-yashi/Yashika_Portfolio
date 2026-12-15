@@ -5,7 +5,7 @@ import { scrollToSection, skipMouseEffects, tiltCard, resetCard } from "../utils
 import "./Hero.css";
 
 // The PDF lives in the /public folder
-const RESUME_URL = `${import.meta.env.BASE_URL}Yashika-Resume.pdf`;
+const RESUME_URL = `${import.meta.env.BASE_URL}Yashika%20Parashar%20CV.pdf`;
 
 // A string shown in the code card (adds the quotes + blue colour)
 const Str = ({ children }) => <span className="tok-str">"{children}"</span>;
